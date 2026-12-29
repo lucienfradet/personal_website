@@ -1,14 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Ici Premiere MTL Stream</title>
     <link>https://ici.radio-canada.ca/ohdio/premiere</link>
+    <atom:link href="https://lucienfradet.com/data/rss/icipremiere.xml" rel="self" type="application/rss+xml"/>
     <description>Live radio stream</description>
+    <language>fr-ca</language>
+    <itunes:author>Lucien</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
     <item>
       <title>Live Stream</title>
+      <description>Live radio stream</description>
       <enclosure url="https://homeserverlcf.tail87436.ts.net/f4ab12f3d8801f606d1e1f5e9bc182ee/radio-canada" type="audio/mpeg"/>
-      <guid>icipremiere-live-stream</guid>
-      <pubDate>Fri, 05 Dec 2025 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">icipremiere-live-stream-2</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <itunes:duration>24:00:00</itunes:duration>
     </item>
   </channel>
 </rss>
