@@ -6,7 +6,7 @@
     <description>Live radio stream</description>
     <item>
       <title>Live Stream</title>
-      <enclosure url="https://18423.live.streamtheworld.com/CBFFM_SRC.mp3" type="audio/mpeg"/>
+      <enclosure url="https://homeserverlcf.tail87436.ts.net/f4ab12f3d8801f606d1e1f5e9bc182ee/radio-canada" type="audio/mpeg"/>
       <guid>icipremiere-live-stream</guid>
       <pubDate>Fri, 05 Dec 2025 00:00:00 GMT</pubDate>
     </item>
