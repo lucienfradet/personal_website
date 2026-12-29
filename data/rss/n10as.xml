@@ -1,14 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>N10AS Radio Stream</title>
     <link>https://n10.as</link>
+    <atom:link href="https://lucienfradet.com/data/rss/n10as.xml" rel="self" type="application/rss+xml"/>
     <description>Live radio stream</description>
+    <language>en-ca</language>
+    <itunes:author>n10.as</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
     <item>
       <title>Live Stream</title>
-      <enclosure url="https://n10as.radiocult.fm/stream" type="audio/mpeg"/>
-      <guid>n10as-live-stream</guid>
+      <description>Live radio stream</description>
+      <enclosure url="https://n10as.radiocult.fm/stream" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">n10as-live-stream</guid>
       <pubDate>Fri, 05 Dec 2025 00:00:00 GMT</pubDate>
+      <itunes:duration>24:00:00</itunes:duration>
     </item>
   </channel>
 </rss>
